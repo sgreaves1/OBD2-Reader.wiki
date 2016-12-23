@@ -1,3 +1,3 @@
 
-![serial cable](https://lh6.ggpht.com/nj6EBQBek5JAhqJ5QjsUGEeoOAdSLG7Y5x6_710ndbSQ7q44xD91jNZqMH1GnxVYiw=w300)
+![car image](OBD2-Reader/OBD2Reader/OBD2Reader/Media/Car.png)
 Welcome to the OBD2-Reader wiki!
